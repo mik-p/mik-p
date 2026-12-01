@@ -67,7 +67,7 @@ I'm a Linux native and use ROS as the defacto tool for robotics projects. I have
 
 <p align="center">
 <!--FACT_START-->
-> The letters KGB stand for Komitet Gosudarstvennoy Bezopasnosti.
+> Most collect calls are made on father`s day.
 <!--FACT_END-->
 </p>
 
