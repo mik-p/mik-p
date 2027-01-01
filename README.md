@@ -67,7 +67,7 @@ I'm a Linux native and use ROS as the defacto tool for robotics projects. I have
 
 <p align="center">
 <!--FACT_START-->
-> Most collect calls are made on father`s day.
+> Honey is the only natural food that is made without destroying any kind of life.
 <!--FACT_END-->
 </p>
 
